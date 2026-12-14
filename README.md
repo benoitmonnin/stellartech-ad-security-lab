@@ -90,4 +90,4 @@ Active Directory Domain Services · DNS · GPO · AGDLP · RBAC · least privile
 - `docs/recovery-incident.md` — technical findings and open issue.
 - `evidence/` — selected lab screenshots and evidence index.
 
-Authorized cybersecurity training environment only. This independent portfolio documents my implementation and observations; it does not redistribute the Jedha course, credentials, lab images or solution files. No live production targets were involved. Public evidence is curated and should receive a final sensitivity review before publication.
+Authorized cybersecurity training environment only. This independent portfolio documents my implementation and observations; it does not redistribute the Jedha course, credentials, lab images or solution files. No live production targets were involved. All published evidence has been reviewed for sensitive information. Testing was conducted exclusively within an authorized cybersecurity training environment.
